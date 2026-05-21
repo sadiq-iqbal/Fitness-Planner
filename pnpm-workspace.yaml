@@ -33,6 +33,12 @@ minimumReleaseAgeExclude:
   # this setting guards against does not apply to our own packages.
   - '@replit/*'
   - stripe-replit-sync
+  # Clerk packages — trusted auth provider, exclude for timely installs
+  - '@clerk/react'
+  - '@clerk/themes'
+  - '@clerk/express'
+  - '@clerk/shared'
+  - 'http-proxy-middleware'
 
 packages:
   - artifacts/*
